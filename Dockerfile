@@ -23,7 +23,7 @@ COPY . .
 RUN builder --config=builder-config.yaml
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install ca-certificates for HTTPS support
 RUN apk --no-cache add ca-certificates
