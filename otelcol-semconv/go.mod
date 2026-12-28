@@ -37,7 +37,7 @@ require (
 	go.opentelemetry.io/collector/processor v1.36.0
 	go.opentelemetry.io/collector/processor/batchprocessor v0.130.0
 	go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.130.0
-	go.opentelemetry.io/collector/receiver v1.52.0
+	go.opentelemetry.io/collector/receiver v1.73.0
 	go.opentelemetry.io/collector/receiver/otlpreceiver v0.130.0
 	golang.org/x/sys v0.48.0
 )
@@ -268,11 +268,11 @@ require (
 	go.opentelemetry.io/collector/confmap/xconfmap v0.146.1 // indirect
 	go.opentelemetry.io/collector/connector/connectortest v0.130.0 // indirect
 	go.opentelemetry.io/collector/connector/xconnector v0.130.0 // indirect
-	go.opentelemetry.io/collector/consumer v1.52.0 // indirect
+	go.opentelemetry.io/collector/consumer v1.73.0 // indirect
 	go.opentelemetry.io/collector/consumer/consumererror v0.146.1 // indirect
 	go.opentelemetry.io/collector/consumer/consumererror/xconsumererror v0.146.1 // indirect
-	go.opentelemetry.io/collector/consumer/consumertest v0.146.1 // indirect
-	go.opentelemetry.io/collector/consumer/xconsumer v0.146.1 // indirect
+	go.opentelemetry.io/collector/consumer/consumertest v0.167.0 // indirect
+	go.opentelemetry.io/collector/consumer/xconsumer v0.167.0 // indirect
 	go.opentelemetry.io/collector/exporter/exporterhelper v0.146.1 // indirect
 	go.opentelemetry.io/collector/exporter/exporterhelper/xexporterhelper v0.146.1 // indirect
 	go.opentelemetry.io/collector/exporter/exportertest v0.146.1 // indirect
@@ -290,10 +290,10 @@ require (
 	go.opentelemetry.io/collector/internal/sharedcomponent v0.130.0 // indirect
 	go.opentelemetry.io/collector/internal/telemetry v0.138.0 // indirect
 	go.opentelemetry.io/collector/pdata v1.73.0 // indirect
-	go.opentelemetry.io/collector/pdata/pprofile v0.146.1 // indirect
-	go.opentelemetry.io/collector/pdata/testdata v0.146.1 // indirect
+	go.opentelemetry.io/collector/pdata/pprofile v0.167.0 // indirect
+	go.opentelemetry.io/collector/pdata/testdata v0.167.0 // indirect
 	go.opentelemetry.io/collector/pdata/xpdata v0.146.1 // indirect
-	go.opentelemetry.io/collector/pipeline v1.52.0 // indirect
+	go.opentelemetry.io/collector/pipeline v1.73.0 // indirect
 	go.opentelemetry.io/collector/pipeline/xpipeline v0.146.1 // indirect
 	go.opentelemetry.io/collector/processor/processorhelper v0.130.0 // indirect
 	go.opentelemetry.io/collector/processor/processorhelper/xprocessorhelper v0.130.0 // indirect
