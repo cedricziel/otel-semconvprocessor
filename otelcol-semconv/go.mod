@@ -24,7 +24,7 @@ require (
 	go.opentelemetry.io/collector/confmap/provider/envprovider v1.36.0
 	go.opentelemetry.io/collector/confmap/provider/fileprovider v1.36.0
 	go.opentelemetry.io/collector/confmap/provider/httpprovider v1.36.0
-	go.opentelemetry.io/collector/confmap/provider/httpsprovider v1.36.0
+	go.opentelemetry.io/collector/confmap/provider/httpsprovider v1.73.0
 	go.opentelemetry.io/collector/confmap/provider/yamlprovider v1.73.0
 	go.opentelemetry.io/collector/connector v0.130.0
 	go.opentelemetry.io/collector/exporter v1.52.0
